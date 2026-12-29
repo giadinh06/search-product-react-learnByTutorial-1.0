@@ -21,7 +21,7 @@ const ProductTable = ({products, searchText, isStockOnly}) => {
         if(product.category !== lastCategory){
             row.push(
                 <ProductCategoryRow
-                    product={product.category}
+                    category={product.category}
                     key={product.category}
                 />
             );
